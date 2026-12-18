@@ -1,0 +1,1 @@
+ C:\\Users\\JCC\\attendix\\.dart_tool\\flutter_build\\28957b5ad7fb0b8d585c7043deddea74\\native_assets.json: 

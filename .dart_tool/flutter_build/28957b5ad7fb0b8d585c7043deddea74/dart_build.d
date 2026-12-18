@@ -1,0 +1,1 @@
+ C:\\Users\\JCC\\attendix\\.dart_tool\\flutter_build\\28957b5ad7fb0b8d585c7043deddea74\\dart_build_result.json:  C:\\Users\\JCC\\Downloads\\flutter_windows_3.24.2-stable\\flutter\\bin\\cache\\dart-sdk\\version C:\\Users\\JCC\\attendix\\.dart_tool\\package_config.json C:\\Users\\JCC\\attendix\\pubspec.yaml c:\\users\\jcc\\attendix\\.dart_tool\\package_config.json
